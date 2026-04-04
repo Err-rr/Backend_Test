@@ -26,7 +26,7 @@ const userSchema = new Schema(
             lowercase: true,
             trim: true
         }
-    }
+    },
 
     {
         timestamps: true // get the timestamps of when the user was created and updated
